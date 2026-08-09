@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+openai-whisper
+geopy
+python-dotenv
+ibm-watsonx-ai
+groq
