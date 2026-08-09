@@ -8,3 +8,4 @@ geopy
 python-dotenv
 ibm-watsonx-ai
 groq
+scikit-learn==1.7.1
