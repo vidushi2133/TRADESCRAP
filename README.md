@@ -1,4 +1,4 @@
-# ♻️ TradeScrap
+#  TradeScrap
 
 ### Turning industrial waste into something useful.
 
@@ -12,7 +12,7 @@ We built TradeScrap to make that connection easier using AI.
 
 ---
 
-## 💡 Why did we build this?
+##  Why did we build this?
 
 Industries produce a huge amount of waste every day — textile scraps, metal waste, plastic, wood, and many other materials.
 
@@ -28,7 +28,7 @@ That's where TradeScrap came from.
 
 ---
 
-## 🚀 What does TradeScrap do?
+##  What does TradeScrap do?
 
 A waste producer can simply list what they have.
 
@@ -42,7 +42,7 @@ The platform also looks at the location of the businesses and gives a match scor
 
 ---
 
-## 🤖 Where does AI come in?
+##  Where does AI come in?
 
 We use **IBM Granite through IBM watsonx.ai** for the AI part of the project.
 
@@ -60,7 +60,7 @@ Basically, we compare the waste description with buyer requirements and find the
 
 ---
 
-## 🎙️ You can also describe your waste using voice
+##  You can also describe your waste using voice
 
 Instead of typing everything, users can use voice input.
 
@@ -68,7 +68,7 @@ We use **Whisper** to convert the speech into text, which is then sent through t
 
 ---
 
-## ⚠️ What about hazardous waste?
+##  What about hazardous waste?
 
 This was something we didn't want to ignore.
 
@@ -80,7 +80,7 @@ This gives the platform an extra safety layer and prevents potentially unsafe ma
 
 ---
 
-## 📍 Matching isn't only about the material
+##  Matching isn't only about the material
 
 A buyer might be a perfect match for some waste, but if they're extremely far away, the match may not be very practical.
 
@@ -97,22 +97,22 @@ The final recommendation considers things like:
 
 ---
 
-## 📊 Impact tracking
+##  Impact tracking
 
 We wanted the platform to show that reusing waste isn't just good for the environment — it can also have economic value.
 
 TradeScrap tracks estimated:
 
-- ♻️ Waste diverted
-- 🌱 CO₂ avoided
-- 💰 Economic value generated
-- 🤝 Successful matches
+- Waste diverted
+- CO₂ avoided
+- Economic value generated
+- Successful matches
 
 These numbers can help users understand the potential impact of their transactions.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React
@@ -145,7 +145,7 @@ These numbers can help users understand the potential impact of their transactio
 
 ---
 
-## 🔄 How it works
+##  How it works
 
 ```text
 User lists industrial waste
